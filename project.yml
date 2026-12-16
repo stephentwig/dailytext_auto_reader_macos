@@ -1,0 +1,88 @@
+name: DailyReader
+options:
+  deploymentTarget:
+    macOS: "14.0"
+  createIntermediateGroups: true
+  generateEmptyDirectories: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    CODE_SIGN_STYLE: Manual
+    CODE_SIGN_IDENTITY: "-"
+    CURRENT_PROJECT_VERSION: 1
+    MARKETING_VERSION: 1.0.0
+    GENERATE_INFOPLIST_FILE: YES
+    ENABLE_HARDENED_RUNTIME: YES
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+targets:
+  DailyReader:
+    type: application
+    platform: macOS
+    sources:
+      - App
+      - Shared
+      - Core
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleDisplayName: Daily Reader
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        CFBundleURLTypes:
+          - CFBundleTypeRole: Viewer
+            CFBundleURLName: com.keisha.dailyreader.mac
+            CFBundleURLSchemes:
+              - dailytextreader
+    settings:
+      base:
+        PRODUCT_NAME: Daily Reader
+        PRODUCT_BUNDLE_IDENTIFIER: com.keisha.dailyreader.mac
+        INFOPLIST_KEY_CFBundleDisplayName: Daily Reader
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.books
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    dependencies:
+      - target: DailyTextWidget
+        embed: true
+  DailyTextWidget:
+    type: app-extension
+    platform: macOS
+    sources:
+      - Shared
+      - Widget
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.keisha.dailyreader.mac.widget
+        SKIP_INSTALL: YES
+        APPLICATION_EXTENSION_API_ONLY: YES
+        ENABLE_APP_SANDBOX: YES
+        ENABLE_OUTGOING_NETWORK_CONNECTIONS: YES
+    info:
+      path: Widget/Info.plist
+      properties:
+        CFBundleDisplayName: Daily Text
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+  DailyReaderTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - Tests
+      - Core
+      - Shared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.keisha.dailyreader.mac.tests
+schemes:
+  DailyReader:
+    build:
+      targets:
+        DailyReader: all
+    run:
+      config: Debug
+    test:
+      targets:
+        - DailyReaderTests
+    archive:
+      config: Release

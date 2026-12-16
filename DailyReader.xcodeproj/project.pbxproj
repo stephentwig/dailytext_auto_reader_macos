@@ -1,0 +1,601 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		03EE6B781A90128ADB4AA936 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0F154E712E06C974EBEAB494 /* Assets.xcassets */; };
+		06C767506DB6CE7BDB087DDC /* ScheduleTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1BED87D0F2392462DE74E3B9 /* ScheduleTests.swift */; };
+		13853EE0D33F7C4808EC578B /* DailyReading.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35C822C922C8B049AC20CABC /* DailyReading.swift */; };
+		2D5EBC3ECC38D04FBAE5E8FE /* SpeechText.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC73901B7F5C289CE5B92678 /* SpeechText.swift */; };
+		43A910B0296E4CBA62BD9083 /* SpeechText.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC73901B7F5C289CE5B92678 /* SpeechText.swift */; };
+		446F7BF25CD031774DAF5910 /* DailyTextWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 1B7F980A96FCDC2A3EFB0FE6 /* DailyTextWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		50A51B6C06BA61DDC6E5A0F6 /* SpeechPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 463D826A4E6C4511AFB55DEB /* SpeechPlayer.swift */; };
+		57C12FB316E7C55A3DF83B72 /* DailyReaderApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB7B8B6BBD9349D8B0E3C749 /* DailyReaderApp.swift */; };
+		64C1D3393FDF642ACD4DB1F0 /* DailyReading.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35C822C922C8B049AC20CABC /* DailyReading.swift */; };
+		71B5DC1CB03E52B1C0B112F1 /* ReadingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F219A96E7E2C082B9C93279 /* ReadingTests.swift */; };
+		72F04F6DBB1DFB41C47E4CF7 /* ReaderModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 080A15AC4407BDDD393F3B79 /* ReaderModel.swift */; };
+		95377B3CFAB579A64B0DCFA6 /* Reading.png in Resources */ = {isa = PBXBuildFile; fileRef = 71A47010B729FE8AFA43086D /* Reading.png */; };
+		A3A8684524F76490689A36B4 /* DailySchedule.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8C20EB89F2C080F3867FBB4 /* DailySchedule.swift */; };
+		AE1A6BC0DCFD059F9723DD75 /* ScheduleAgent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FAFEEABF322AB73FFB909A3 /* ScheduleAgent.swift */; };
+		BB7739A0B810828D7F3DB4EE /* DailyReading.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35C822C922C8B049AC20CABC /* DailyReading.swift */; };
+		C97E87BB737674822CC383AF /* SpeechTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E674E603C8B780874F1262B7 /* SpeechTests.swift */; };
+		CA898C9AFA97ED940FD16245 /* DailySchedule.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8C20EB89F2C080F3867FBB4 /* DailySchedule.swift */; };
+		D4524EEE2A124C8649F33044 /* ReaderSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AAFFA0F1C79F149B5E0F59C /* ReaderSettings.swift */; };
+		EA5E91F7189D821E3E529FDE /* ReaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 782D7629ACD993132DC1D6AF /* ReaderView.swift */; };
+		EF137F6F8AACB1332253F4C4 /* DailyTextWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F23735E8763F91489DB9C78 /* DailyTextWidget.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D1CC9A129D1EFE723C814CB1 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A2032DB07EDF4A81B569A183 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9FE489F0FB2A02F42A4602BB;
+			remoteInfo = DailyTextWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		760C74BF69385BE0839F7308 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				446F7BF25CD031774DAF5910 /* DailyTextWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		080A15AC4407BDDD393F3B79 /* ReaderModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaderModel.swift; sourceTree = "<group>"; };
+		0AAFFA0F1C79F149B5E0F59C /* ReaderSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaderSettings.swift; sourceTree = "<group>"; };
+		0F154E712E06C974EBEAB494 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		1B7F980A96FCDC2A3EFB0FE6 /* DailyTextWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = DailyTextWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		1BED87D0F2392462DE74E3B9 /* ScheduleTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScheduleTests.swift; sourceTree = "<group>"; };
+		1F23735E8763F91489DB9C78 /* DailyTextWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyTextWidget.swift; sourceTree = "<group>"; };
+		31B80C55B2CD27435C09BC4A /* DailyReader.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DailyReader.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		35C822C922C8B049AC20CABC /* DailyReading.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyReading.swift; sourceTree = "<group>"; };
+		3FAFEEABF322AB73FFB909A3 /* ScheduleAgent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScheduleAgent.swift; sourceTree = "<group>"; };
+		463D826A4E6C4511AFB55DEB /* SpeechPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechPlayer.swift; sourceTree = "<group>"; };
+		469D8E36EAED2E88D656F09D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		66BF1140B120BF7549D23145 /* DailyReaderTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DailyReaderTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		71A47010B729FE8AFA43086D /* Reading.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Reading.png; sourceTree = "<group>"; };
+		782D7629ACD993132DC1D6AF /* ReaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaderView.swift; sourceTree = "<group>"; };
+		8F219A96E7E2C082B9C93279 /* ReadingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReadingTests.swift; sourceTree = "<group>"; };
+		A8C20EB89F2C080F3867FBB4 /* DailySchedule.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailySchedule.swift; sourceTree = "<group>"; };
+		BB7B8B6BBD9349D8B0E3C749 /* DailyReaderApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyReaderApp.swift; sourceTree = "<group>"; };
+		BC73901B7F5C289CE5B92678 /* SpeechText.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechText.swift; sourceTree = "<group>"; };
+		BEC0708B7A09C9A1203A7142 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		E674E603C8B780874F1262B7 /* SpeechTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		5858A2E4D75AC4B0F619A9B5 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				0F154E712E06C974EBEAB494 /* Assets.xcassets */,
+				71A47010B729FE8AFA43086D /* Reading.png */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		6E3DE356E70B1ACED50B7C05 /* Widget */ = {
+			isa = PBXGroup;
+			children = (
+				1F23735E8763F91489DB9C78 /* DailyTextWidget.swift */,
+				469D8E36EAED2E88D656F09D /* Info.plist */,
+			);
+			path = Widget;
+			sourceTree = "<group>";
+		};
+		8DC70D51003F9883BCF48720 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				31B80C55B2CD27435C09BC4A /* DailyReader.app */,
+				66BF1140B120BF7549D23145 /* DailyReaderTests.xctest */,
+				1B7F980A96FCDC2A3EFB0FE6 /* DailyTextWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AD8FAF9150A9874A4E055CA4 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				A8C20EB89F2C080F3867FBB4 /* DailySchedule.swift */,
+				BC73901B7F5C289CE5B92678 /* SpeechText.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		C58F8B3FF7F10DAE314A2B68 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				8F219A96E7E2C082B9C93279 /* ReadingTests.swift */,
+				1BED87D0F2392462DE74E3B9 /* ScheduleTests.swift */,
+				E674E603C8B780874F1262B7 /* SpeechTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		CADC1ED999850E9A2ABA3469 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				35C822C922C8B049AC20CABC /* DailyReading.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		F4ED87A5FEC6B0957683767E /* App */ = {
+			isa = PBXGroup;
+			children = (
+				BB7B8B6BBD9349D8B0E3C749 /* DailyReaderApp.swift */,
+				BEC0708B7A09C9A1203A7142 /* Info.plist */,
+				080A15AC4407BDDD393F3B79 /* ReaderModel.swift */,
+				0AAFFA0F1C79F149B5E0F59C /* ReaderSettings.swift */,
+				782D7629ACD993132DC1D6AF /* ReaderView.swift */,
+				3FAFEEABF322AB73FFB909A3 /* ScheduleAgent.swift */,
+				463D826A4E6C4511AFB55DEB /* SpeechPlayer.swift */,
+				5858A2E4D75AC4B0F619A9B5 /* Resources */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		FE7C06351479C29E189EE840 = {
+			isa = PBXGroup;
+			children = (
+				F4ED87A5FEC6B0957683767E /* App */,
+				AD8FAF9150A9874A4E055CA4 /* Core */,
+				CADC1ED999850E9A2ABA3469 /* Shared */,
+				C58F8B3FF7F10DAE314A2B68 /* Tests */,
+				6E3DE356E70B1ACED50B7C05 /* Widget */,
+				8DC70D51003F9883BCF48720 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		23A6700D066A250C520A4B4C /* DailyReader */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 438B83014080B0501E1D32DD /* Build configuration list for PBXNativeTarget "DailyReader" */;
+			buildPhases = (
+				CB5295B76809273012211CCB /* Sources */,
+				CFA0676A348478043EECFFE7 /* Resources */,
+				760C74BF69385BE0839F7308 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				15528B6C3A08F03F652F5063 /* PBXTargetDependency */,
+			);
+			name = DailyReader;
+			packageProductDependencies = (
+			);
+			productName = DailyReader;
+			productReference = 31B80C55B2CD27435C09BC4A /* DailyReader.app */;
+			productType = "com.apple.product-type.application";
+		};
+		9FE489F0FB2A02F42A4602BB /* DailyTextWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C7F508D2013E4FB9EDC09F31 /* Build configuration list for PBXNativeTarget "DailyTextWidget" */;
+			buildPhases = (
+				14140C759644DB1270661AEB /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DailyTextWidget;
+			packageProductDependencies = (
+			);
+			productName = DailyTextWidget;
+			productReference = 1B7F980A96FCDC2A3EFB0FE6 /* DailyTextWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		FF81C19D929FC610C2061E04 /* DailyReaderTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = ACBA0C5A2D5795624091B34C /* Build configuration list for PBXNativeTarget "DailyReaderTests" */;
+			buildPhases = (
+				B6D8947BA10D95A04E2468DA /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DailyReaderTests;
+			packageProductDependencies = (
+			);
+			productName = DailyReaderTests;
+			productReference = 66BF1140B120BF7549D23145 /* DailyReaderTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A2032DB07EDF4A81B569A183 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					23A6700D066A250C520A4B4C = {
+						ProvisioningStyle = Manual;
+					};
+					9FE489F0FB2A02F42A4602BB = {
+						ProvisioningStyle = Manual;
+					};
+					FF81C19D929FC610C2061E04 = {
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = 2BF7B67D5037614ECB571C30 /* Build configuration list for PBXProject "DailyReader" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = FE7C06351479C29E189EE840;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 8DC70D51003F9883BCF48720 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				23A6700D066A250C520A4B4C /* DailyReader */,
+				9FE489F0FB2A02F42A4602BB /* DailyTextWidget */,
+				FF81C19D929FC610C2061E04 /* DailyReaderTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		CFA0676A348478043EECFFE7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				03EE6B781A90128ADB4AA936 /* Assets.xcassets in Resources */,
+				95377B3CFAB579A64B0DCFA6 /* Reading.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		14140C759644DB1270661AEB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				64C1D3393FDF642ACD4DB1F0 /* DailyReading.swift in Sources */,
+				EF137F6F8AACB1332253F4C4 /* DailyTextWidget.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B6D8947BA10D95A04E2468DA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				13853EE0D33F7C4808EC578B /* DailyReading.swift in Sources */,
+				CA898C9AFA97ED940FD16245 /* DailySchedule.swift in Sources */,
+				71B5DC1CB03E52B1C0B112F1 /* ReadingTests.swift in Sources */,
+				06C767506DB6CE7BDB087DDC /* ScheduleTests.swift in Sources */,
+				C97E87BB737674822CC383AF /* SpeechTests.swift in Sources */,
+				43A910B0296E4CBA62BD9083 /* SpeechText.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CB5295B76809273012211CCB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				57C12FB316E7C55A3DF83B72 /* DailyReaderApp.swift in Sources */,
+				BB7739A0B810828D7F3DB4EE /* DailyReading.swift in Sources */,
+				A3A8684524F76490689A36B4 /* DailySchedule.swift in Sources */,
+				72F04F6DBB1DFB41C47E4CF7 /* ReaderModel.swift in Sources */,
+				D4524EEE2A124C8649F33044 /* ReaderSettings.swift in Sources */,
+				EA5E91F7189D821E3E529FDE /* ReaderView.swift in Sources */,
+				AE1A6BC0DCFD059F9723DD75 /* ScheduleAgent.swift in Sources */,
+				50A51B6C06BA61DDC6E5A0F6 /* SpeechPlayer.swift in Sources */,
+				2D5EBC3ECC38D04FBAE5E8FE /* SpeechText.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		15528B6C3A08F03F652F5063 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9FE489F0FB2A02F42A4602BB /* DailyTextWidget */;
+			targetProxy = D1CC9A129D1EFE723C814CB1 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		07E05B3F4DCCB286708B6415 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				INFOPLIST_FILE = Widget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.keisha.dailyreader.mac.widget;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		1D6C4807BA65AF05D8E4631C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		2C9BCA695E7236854407BA16 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.keisha.dailyreader.mac.tests;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		358F5C8BAB6EA706BDA70984 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		80769300A94E7E60384EBAFB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = App/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Daily Reader";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.books";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.keisha.dailyreader.mac;
+				PRODUCT_NAME = "Daily Reader";
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		8F4B241613007733899D4597 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = App/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Daily Reader";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.books";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.keisha.dailyreader.mac;
+				PRODUCT_NAME = "Daily Reader";
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		94858E3994DA5894AD177141 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.keisha.dailyreader.mac.tests;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		A4ED874E772386E2BE36BD10 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				INFOPLIST_FILE = Widget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.keisha.dailyreader.mac.widget;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2BF7B67D5037614ECB571C30 /* Build configuration list for PBXProject "DailyReader" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				358F5C8BAB6EA706BDA70984 /* Debug */,
+				1D6C4807BA65AF05D8E4631C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		438B83014080B0501E1D32DD /* Build configuration list for PBXNativeTarget "DailyReader" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				80769300A94E7E60384EBAFB /* Debug */,
+				8F4B241613007733899D4597 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		ACBA0C5A2D5795624091B34C /* Build configuration list for PBXNativeTarget "DailyReaderTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				94858E3994DA5894AD177141 /* Debug */,
+				2C9BCA695E7236854407BA16 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C7F508D2013E4FB9EDC09F31 /* Build configuration list for PBXNativeTarget "DailyTextWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A4ED874E772386E2BE36BD10 /* Debug */,
+				07E05B3F4DCCB286708B6415 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A2032DB07EDF4A81B569A183 /* Project object */;
+}
