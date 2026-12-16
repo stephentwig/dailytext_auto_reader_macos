@@ -95,6 +95,14 @@ struct ReaderSettings: View {
         }.padding(20).card()
     }
 
+    private func countryLabel(_ country: String) -> some View {
+        Text(country)
+            .font(.system(size: 10, weight: .semibold))
+            .textCase(.uppercase)
+            .tracking(0.7)
+            .foregroundStyle(Color.readerMuted)
+    }
+
     private var voice: some View {
         VStack(alignment: .leading, spacing: 18) {
             heading("Reading voice", symbol: "waveform")
@@ -103,8 +111,12 @@ struct ReaderSettings: View {
                     VStack(alignment: .leading, spacing: 3) {
                         Text(model.voice?.title ?? "No English voice")
                             .font(.system(size: 15, weight: .medium)).lineLimit(1)
-                        Text(model.voice?.region ?? "Check System Settings")
-                            .font(.system(size: 12)).foregroundStyle(Color.readerMuted)
+                        if let voice = model.voice {
+                            countryLabel(voice.region)
+                        } else {
+                            Text("Check System Settings")
+                                .font(.system(size: 12)).foregroundStyle(Color.readerMuted)
+                        }
                     }
                     Spacer()
                     Image(systemName: "chevron.up.chevron.down").foregroundStyle(Color.readerMuted)
@@ -118,7 +130,7 @@ struct ReaderSettings: View {
                 let voices = Dictionary(grouping: model.voices, by: \.region)
                 List {
                     ForEach(voices.keys.sorted(), id: \.self) { region in
-                        Section(region) {
+                        Section {
                             ForEach(voices[region] ?? []) { voice in
                                 Button {
                                     model.voiceID = voice.id
@@ -126,6 +138,8 @@ struct ReaderSettings: View {
                                 } label: {
                                     HStack {
                                         Text(voice.title)
+                                            .font(.system(size: 14, weight: .medium))
+                                            .foregroundStyle(Color.readerInk)
                                         Spacer()
                                         if voice.id == model.voiceID {
                                             Image(systemName: "checkmark").foregroundStyle(Color.readerAccent)
@@ -134,6 +148,8 @@ struct ReaderSettings: View {
                                 }
                                 .buttonStyle(.plain)
                             }
+                        } header: {
+                            countryLabel(region)
                         }
                     }
                 }.frame(width: 264, height: 360)
