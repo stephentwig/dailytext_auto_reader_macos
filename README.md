@@ -1,30 +1,90 @@
 # Daily Reader for macOS
 
-Daily Reader reads the English daily scripture and commentary from [Watchtower Online Library](https://wol.jw.org/en/wol/h/r1/lp-e). The native SwiftUI app uses installed macOS voices through AVSpeechSynthesizer. It has no Kokoro model, speech service, or third-party library dependency.
+Read or listen to today’s English scripture and commentary from [Watchtower Online Library](https://wol.jw.org/en/wol/h/r1/lp-e). Start a reading from the app, ask Siri, or schedule it to play each day, even after you quit Daily Reader.
 
-## Using the app
+Daily Reader runs on **macOS 14 or later** and uses the English voices installed on your Mac. Speech is generated on the device. No Kokoro model or separate speech service is required.
 
-- Open **Daily Reader** and choose **Read aloud now**. Use Space to play, pause or resume and Command-period to stop. The menu bar book also has playback controls.
-- Choose an installed English voice, set the speed from 0.75× to 1.40× and select **Preview voice**. Playback speaks the date, scripture, reference and commentary. It expands Bible references and skips parenthetical citations and trailing publication codes. The display retains these references.
-- Use the toolbar to change text size or refresh the reading. Command-R refreshes. The last complete reading stays available offline. A previous day is clearly marked and never played as today's automatic reading.
-- For the desktop widget, Control-click the desktop, choose **Edit Widgets**, search for **Daily Reader** or **Daily Text** and select a size. The refresh arrow requests an update. macOS controls widget update timing.
+![Daily Reader in light mode with a sample reading, the daily schedule and voice controls](docs/screenshots/reading.png)
 
-## Background playback
+*The light and dark mode screenshots use a sample reading and settings. The app retrieves the current reading when you open it.*
 
-Set the local time with the pencil, then turn on **Daily schedule**. A fresh installation starts with the schedule off and a 7 AM preset. The app can be quit completely. At the scheduled time, macOS opens it in the background. The menu bar controls remain available after the main window closes.
+## Get started
 
-The account must be logged in and background launches must be allowed. If the Mac sleeps through the scheduled time, macOS can deliver the alarm on wake that day. The app does not power on a Mac or wake it from sleep. New readings require internet access. If the app is moved, open it in the new location to update the scheduled path.
+1. Open [`DailyReader.xcodeproj`](DailyReader.xcodeproj) in Xcode, select the **DailyReader** scheme and choose **My Mac**.
+2. Press **⌘R** to build and run. Connect to the internet for the first reading.
+3. Choose a **Reading voice**, adjust the speed from 0.75× to 1.40× and click **Preview voice**.
+4. Click **Read aloud now** to hear the date, scripture, reference and commentary.
 
-Turning the switch off removes the per-user launch agent at `~/Library/LaunchAgents/com.keisha.dailyreader.mac.schedule.plist`. Turn it off before uninstalling. The main app is unsandboxed to manage this one user-level job. No administrator privileges are needed.
+For a copy you can keep in Applications, follow [Build and install](#build-and-install).
 
-## Siri
+## Listen and read along
 
-Say **“Hey Siri, read me the daily text.”** Siri uses the name of a [shortcut in your library](https://support.apple.com/guide/shortcuts-mac/apd07c25bb38/mac). The voice trigger requires Siri listening to be enabled. To set it up on another Mac, open the app once, then create a shortcut named **Read me the daily text**. Give it one **Open URLs** action with `dailytextreader://read-today`. Run the shortcut to confirm playback. It only requests the current reading, with no text passed in the URL.
+Daily Reader expands abbreviated Bible references and pauses before the commentary. Parenthetical scripture references and publication codes stay visible on the page but are skipped during playback.
 
-## Build and test
+| Action | Control |
+| --- | --- |
+| Play, pause or resume | Space |
+| Stop | ⌘. |
+| Refresh today’s reading | ⌘R |
+| Change text size | **Aa** in the toolbar |
+| Control playback with the window closed | Daily Reader’s menu bar icon |
 
-The checked-in Xcode project targets macOS 14 or later. Open `DailyReader.xcodeproj` and select the **DailyReader** scheme, or run `./Scripts/build.sh` with Xcode installed. The script runs the offline tests and produces `build/Daily Reader.zip`. The build is locally signed for development. Public distribution requires appropriate signing and notarization. If changing the target or file layout, regenerate the Xcode project with `xcodegen generate` using `project.yml`.
+![Dark mode during playback with a progress bar, Pause and Stop controls](docs/screenshots/playback.png)
 
-The app saves the latest complete text in `~/Library/Application Support/DailyReader/reading.json` and preferences in the app's defaults. The sandboxed WidgetKit extension maintains a separate copy. No reading text is sent to a speech server.
+## Pictures from the cited article
 
-The artwork and speech conventions come from the supplied [Android project](https://github.com/thriftydorcas/dailytext-reader). Daily Reader is independently developed and is not affiliated with or endorsed by Jehovah’s Witnesses. Readings remain subject to their owners’ rights and the source site's terms. Site layout changes can affect retrieval.
+Scroll past the commentary to see pictures and captions from the referenced Watchtower article. Select the article title to open the source at the cited passage. The pictures appear in article order and can illustrate paragraphs beyond the day’s excerpt.
+
+Pictures load separately, so you can start listening while they download. If a picture fails to load, click **Retry picture**. Articles without pictures still have a link to the source.
+
+<img src="docs/screenshots/article.png" alt="The first illustration and caption from the cited Watchtower article below the commentary" width="670">
+
+*Example from [Remain Jehovah’s Guest Forever!](https://wol.jw.org/en/wol/d/r1/lp-e/2024446) in The Watchtower, June 2024.*
+
+## Schedule a daily reading
+
+Click the pencil beside the time, choose a local time, click **Save** and turn on **Daily schedule**. A fresh installation starts with the switch off and the time set to 7 AM.
+
+You can close the window or quit the app. A per-user macOS launch agent starts Daily Reader in the background at the scheduled time. Stay signed in and allow background launches. If the Mac is asleep, playback can start when it wakes that day. The alarm cannot wake a sleeping Mac or turn on a powered-off Mac.
+
+If you move the app, open it once from its new location to update the alarm. Turn off **Daily schedule** before uninstalling to remove the launch agent.
+
+## Ask Siri
+
+Say **“Hey Siri, read me the daily text.”** The reading uses the voice and speed selected in Daily Reader.
+
+To set up the phrase on another Mac, open Daily Reader once, then follow these steps.
+
+1. Create a new shortcut in the **Shortcuts** app.
+2. Add the **Open URLs** action and enter `dailytextreader://read-today`.
+3. Name the shortcut **Read me the daily text** and run it once to check playback.
+
+Siri uses the [name of the shortcut](https://support.apple.com/guide/shortcuts-mac/apd07c25bb38/mac). Enable listening for Siri on your Mac to use the hands-free phrase.
+
+<img src="docs/screenshots/siri.png" alt="Daily Reader’s built-in instructions for creating the Siri shortcut" width="410">
+
+## Add the desktop widget
+
+Control-click the desktop, choose **Edit Widgets** and search for **Daily Reader** or **Daily Text**. Drag a small, medium or large widget onto the desktop and click **Done**. Click the widget to open the app or use the refresh arrow to request an update. macOS manages automatic widget updates.
+
+## Build and install
+
+With Xcode installed and selected as the active developer directory, run the following from the repository root.
+
+```sh
+./Scripts/build.sh
+```
+
+The [build script](Scripts/build.sh) runs the offline tests, builds the release app, checks its local signature and creates `build/Daily Reader.zip`. Unzip it, move **Daily Reader.app** into Applications and open it once. The app is signed for local use. Public distribution requires appropriate signing and notarization.
+
+The Xcode project is checked in. If you change targets or source file layout, update [`project.yml`](project.yml) and run `xcodegen generate` with XcodeGen installed.
+
+## Offline use and local data
+
+The app saves the latest complete reading in `~/Library/Application Support/DailyReader/reading.json`. If the connection fails, you can read the saved copy. Older readings are labeled and never played as today’s scheduled reading. The sandboxed widget keeps its own copy.
+
+Preferences stay in macOS user defaults. The main app runs outside the App Sandbox to manage its own scheduled job at `~/Library/LaunchAgents/com.keisha.dailyreader.mac.schedule.plist`. The Siri link contains only the request to start today’s reading.
+
+## Credits
+
+The artwork and speech conventions come from the [Android project](https://github.com/thriftydorcas/dailytext-reader). Daily Reader is independently developed and is not affiliated with or endorsed by Jehovah’s Witnesses. The readings remain subject to their owners’ rights and the source site’s terms. Changes to the source page can affect retrieval.
