@@ -15,17 +15,21 @@
 		446F7BF25CD031774DAF5910 /* DailyTextWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 1B7F980A96FCDC2A3EFB0FE6 /* DailyTextWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		50A51B6C06BA61DDC6E5A0F6 /* SpeechPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 463D826A4E6C4511AFB55DEB /* SpeechPlayer.swift */; };
 		57C12FB316E7C55A3DF83B72 /* DailyReaderApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB7B8B6BBD9349D8B0E3C749 /* DailyReaderApp.swift */; };
+		622E47DC480E1EE224BD9D66 /* ArticlePictures.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1AF52B7A515D29C33147D136 /* ArticlePictures.swift */; };
 		64C1D3393FDF642ACD4DB1F0 /* DailyReading.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35C822C922C8B049AC20CABC /* DailyReading.swift */; };
 		71B5DC1CB03E52B1C0B112F1 /* ReadingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F219A96E7E2C082B9C93279 /* ReadingTests.swift */; };
 		72F04F6DBB1DFB41C47E4CF7 /* ReaderModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 080A15AC4407BDDD393F3B79 /* ReaderModel.swift */; };
+		7D66FD229A96DB6536B0F9A4 /* ArticleTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FCA7278EABDA119394EFBF31 /* ArticleTests.swift */; };
 		95377B3CFAB579A64B0DCFA6 /* Reading.png in Resources */ = {isa = PBXBuildFile; fileRef = 71A47010B729FE8AFA43086D /* Reading.png */; };
 		A3A8684524F76490689A36B4 /* DailySchedule.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8C20EB89F2C080F3867FBB4 /* DailySchedule.swift */; };
 		AE1A6BC0DCFD059F9723DD75 /* ScheduleAgent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FAFEEABF322AB73FFB909A3 /* ScheduleAgent.swift */; };
 		BB7739A0B810828D7F3DB4EE /* DailyReading.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35C822C922C8B049AC20CABC /* DailyReading.swift */; };
+		C48A9198166FB5A6478133E8 /* WatchtowerArticle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19E3F68AA09464183A6D28D7 /* WatchtowerArticle.swift */; };
 		C97E87BB737674822CC383AF /* SpeechTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E674E603C8B780874F1262B7 /* SpeechTests.swift */; };
 		CA898C9AFA97ED940FD16245 /* DailySchedule.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8C20EB89F2C080F3867FBB4 /* DailySchedule.swift */; };
 		D4524EEE2A124C8649F33044 /* ReaderSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AAFFA0F1C79F149B5E0F59C /* ReaderSettings.swift */; };
 		EA5E91F7189D821E3E529FDE /* ReaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 782D7629ACD993132DC1D6AF /* ReaderView.swift */; };
+		ECC91C58F296DE59103263E6 /* WatchtowerArticle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19E3F68AA09464183A6D28D7 /* WatchtowerArticle.swift */; };
 		EF137F6F8AACB1332253F4C4 /* DailyTextWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F23735E8763F91489DB9C78 /* DailyTextWidget.swift */; };
 /* End PBXBuildFile section */
 
@@ -57,6 +61,8 @@
 		080A15AC4407BDDD393F3B79 /* ReaderModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaderModel.swift; sourceTree = "<group>"; };
 		0AAFFA0F1C79F149B5E0F59C /* ReaderSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaderSettings.swift; sourceTree = "<group>"; };
 		0F154E712E06C974EBEAB494 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		19E3F68AA09464183A6D28D7 /* WatchtowerArticle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchtowerArticle.swift; sourceTree = "<group>"; };
+		1AF52B7A515D29C33147D136 /* ArticlePictures.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArticlePictures.swift; sourceTree = "<group>"; };
 		1B7F980A96FCDC2A3EFB0FE6 /* DailyTextWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = DailyTextWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		1BED87D0F2392462DE74E3B9 /* ScheduleTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScheduleTests.swift; sourceTree = "<group>"; };
 		1F23735E8763F91489DB9C78 /* DailyTextWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyTextWidget.swift; sourceTree = "<group>"; };
@@ -74,6 +80,7 @@
 		BC73901B7F5C289CE5B92678 /* SpeechText.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechText.swift; sourceTree = "<group>"; };
 		BEC0708B7A09C9A1203A7142 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		E674E603C8B780874F1262B7 /* SpeechTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechTests.swift; sourceTree = "<group>"; };
+		FCA7278EABDA119394EFBF31 /* ArticleTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArticleTests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXGroup section */
@@ -110,6 +117,7 @@
 			children = (
 				A8C20EB89F2C080F3867FBB4 /* DailySchedule.swift */,
 				BC73901B7F5C289CE5B92678 /* SpeechText.swift */,
+				19E3F68AA09464183A6D28D7 /* WatchtowerArticle.swift */,
 			);
 			path = Core;
 			sourceTree = "<group>";
@@ -117,6 +125,7 @@
 		C58F8B3FF7F10DAE314A2B68 /* Tests */ = {
 			isa = PBXGroup;
 			children = (
+				FCA7278EABDA119394EFBF31 /* ArticleTests.swift */,
 				8F219A96E7E2C082B9C93279 /* ReadingTests.swift */,
 				1BED87D0F2392462DE74E3B9 /* ScheduleTests.swift */,
 				E674E603C8B780874F1262B7 /* SpeechTests.swift */,
@@ -135,6 +144,7 @@
 		F4ED87A5FEC6B0957683767E /* App */ = {
 			isa = PBXGroup;
 			children = (
+				1AF52B7A515D29C33147D136 /* ArticlePictures.swift */,
 				BB7B8B6BBD9349D8B0E3C749 /* DailyReaderApp.swift */,
 				BEC0708B7A09C9A1203A7142 /* Info.plist */,
 				080A15AC4407BDDD393F3B79 /* ReaderModel.swift */,
@@ -283,12 +293,14 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				7D66FD229A96DB6536B0F9A4 /* ArticleTests.swift in Sources */,
 				13853EE0D33F7C4808EC578B /* DailyReading.swift in Sources */,
 				CA898C9AFA97ED940FD16245 /* DailySchedule.swift in Sources */,
 				71B5DC1CB03E52B1C0B112F1 /* ReadingTests.swift in Sources */,
 				06C767506DB6CE7BDB087DDC /* ScheduleTests.swift in Sources */,
 				C97E87BB737674822CC383AF /* SpeechTests.swift in Sources */,
 				43A910B0296E4CBA62BD9083 /* SpeechText.swift in Sources */,
+				C48A9198166FB5A6478133E8 /* WatchtowerArticle.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -296,6 +308,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				622E47DC480E1EE224BD9D66 /* ArticlePictures.swift in Sources */,
 				57C12FB316E7C55A3DF83B72 /* DailyReaderApp.swift in Sources */,
 				BB7739A0B810828D7F3DB4EE /* DailyReading.swift in Sources */,
 				A3A8684524F76490689A36B4 /* DailySchedule.swift in Sources */,
@@ -305,6 +318,7 @@
 				AE1A6BC0DCFD059F9723DD75 /* ScheduleAgent.swift in Sources */,
 				50A51B6C06BA61DDC6E5A0F6 /* SpeechPlayer.swift in Sources */,
 				2D5EBC3ECC38D04FBAE5E8FE /* SpeechText.swift in Sources */,
+				ECC91C58F296DE59103263E6 /* WatchtowerArticle.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -374,7 +388,7 @@
 				CODE_SIGN_IDENTITY = "-";
 				CODE_SIGN_STYLE = Manual;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_NS_ASSERTIONS = NO;
@@ -390,7 +404,7 @@
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				MACOSX_DEPLOYMENT_TARGET = 14.0;
-				MARKETING_VERSION = 1.0.0;
+				MARKETING_VERSION = 1.1.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -452,7 +466,7 @@
 				CODE_SIGN_IDENTITY = "-";
 				CODE_SIGN_STYLE = Manual;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
@@ -474,7 +488,7 @@
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				MACOSX_DEPLOYMENT_TARGET = 14.0;
-				MARKETING_VERSION = 1.0.0;
+				MARKETING_VERSION = 1.1.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;

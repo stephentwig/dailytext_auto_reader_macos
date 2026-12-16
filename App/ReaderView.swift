@@ -61,6 +61,10 @@ struct ReaderView: View {
                         ReadingHeader(day: model.displayedDay, isToday: model.reading == nil || model.hasToday)
                         if let reading = model.reading {
                             article(reading)
+                            ForEach(reading.articles ?? []) { reference in
+                                ArticlePictures(reference: reference, refresh: model.pictureRevision > 0)
+                                    .id(model.pictureRevision)
+                            }
                         } else {
                             placeholder
                         }

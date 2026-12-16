@@ -25,6 +25,8 @@ struct DailyReading: Codable, Equatable, Sendable {
     let day: ReadingDay
     let scripture: String
     let commentary: String
+    // nil identifies readings cached before article links were stored.
+    var articles: [WatchtowerReference]?
 
     var verse: String {
         guard let index = scripture.lastIndex(of: "—") else { return scripture }
@@ -34,6 +36,22 @@ struct DailyReading: Codable, Equatable, Sendable {
     var reference: String? {
         guard let index = scripture.lastIndex(of: "—") else { return nil }
         return scripture[scripture.index(after: index)...].trimmingCharacters(in: CharacterSet(charactersIn: " ."))
+    }
+}
+
+struct WatchtowerReference: Codable, Equatable, Identifiable, Sendable {
+    let citation: String
+    let url: URL
+    var id: URL { url }
+}
+
+enum LibraryURL {
+    static func resolve(_ path: String?, relativeTo base: URL) -> URL? {
+        guard let path, !path.isEmpty,
+              let url = URL(string: path, relativeTo: base)?.absoluteURL,
+              url.scheme == "https", url.host == "wol.jw.org",
+              url.user == nil, url.password == nil, url.port == nil else { return nil }
+        return url
     }
 }
 
@@ -76,6 +94,7 @@ enum ReadingParser {
 
         var scripture = ""
         var paragraphs: [String] = []
+        var references: [WatchtowerReference] = []
         for node in nodes.dropFirst(header + 1).prefix(while: { $0.name != "h2" }) {
             let classes = node.attribute(forName: "class")?.stringValue?.split(whereSeparator: \.isWhitespace) ?? []
             if classes.contains("themeScrp") {
@@ -83,13 +102,22 @@ enum ReadingParser {
             } else if classes.contains("sb"), !scripture.isEmpty {
                 let text = clean(node)
                 if !text.isEmpty { paragraphs.append(text) }
+                for case let link as XMLElement in try node.nodes(forXPath: ".//a[@href]") {
+                    let citation = clean(link)
+                    guard citation.range(of: #"^wp?\d{2}\b"#, options: [.caseInsensitive, .regularExpression]) != nil,
+                          let url = LibraryURL.resolve(link.attribute(forName: "href")?.stringValue, relativeTo: day.source),
+                          url.path.hasPrefix("/en/wol/pc/") || url.path.hasPrefix("/en/wol/d/"),
+                          !references.contains(where: { $0.url == url }) else { continue }
+                    references.append(WatchtowerReference(citation: citation, url: url))
+                }
             }
         }
         guard !scripture.isEmpty, !paragraphs.isEmpty else { throw ReadingFailure.invalidPage }
-        return DailyReading(day: day, scripture: scripture, commentary: paragraphs.joined(separator: "\n\n"))
+        return DailyReading(day: day, scripture: scripture,
+                            commentary: paragraphs.joined(separator: "\n\n"), articles: references)
     }
 
-    private static func clean(_ node: XMLNode) -> String {
+    static func clean(_ node: XMLNode) -> String {
         (node.stringValue ?? "")
             .replacingOccurrences(of: #"[\x{200B}-\x{200D}\x{FEFF}]"#, with: "", options: .regularExpression)
             .split(whereSeparator: \.isWhitespace).joined(separator: " ")

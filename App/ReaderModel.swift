@@ -7,6 +7,7 @@ final class ReaderModel: ObservableObject {
     @Published private(set) var day = ReadingDay()
     @Published private(set) var reading: DailyReading?
     @Published private(set) var loading = false
+    @Published private(set) var pictureRevision = 0
     @Published private(set) var loadError: String?
     @Published private(set) var schedule: DailySchedule
     @Published private(set) var scheduleError: String?
@@ -75,7 +76,10 @@ final class ReaderModel: ObservableObject {
                 let result = try await ReadingStore.shared.reading(for: target, refresh: refresh)
                 guard !Task.isCancelled, target == self.day else { return }
                 self.reading = result
-                if refresh { WidgetCenter.shared.reloadAllTimelines() }
+                if refresh {
+                    self.pictureRevision += 1
+                    WidgetCenter.shared.reloadAllTimelines()
+                }
             } catch {
                 let cached = await ReadingStore.shared.cached()
                 guard !Task.isCancelled, target == self.day else { return }
@@ -92,6 +96,13 @@ final class ReaderModel: ObservableObject {
             self.loading = false
             if self.playWhenReady, self.hasToday { self.read() }
             self.playWhenReady = false
+            // Upgrade a pre-picture cache in the background, after speech
+            // has started. An offline upgrade leaves the saved text intact.
+            if self.hasToday, self.reading?.articles == nil, !refresh,
+               let updated = try? await ReadingStore.shared.reading(for: target, refresh: true),
+               !Task.isCancelled, target == self.day {
+                self.reading = updated
+            }
         }
     }
 
