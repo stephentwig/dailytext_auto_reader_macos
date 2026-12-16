@@ -79,6 +79,7 @@
 		BB7B8B6BBD9349D8B0E3C749 /* DailyReaderApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyReaderApp.swift; sourceTree = "<group>"; };
 		BC73901B7F5C289CE5B92678 /* SpeechText.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechText.swift; sourceTree = "<group>"; };
 		BEC0708B7A09C9A1203A7142 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		CC2758F4B83817C09FE0D2F9 /* DailyTextWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = DailyTextWidget.entitlements; sourceTree = "<group>"; };
 		E674E603C8B780874F1262B7 /* SpeechTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechTests.swift; sourceTree = "<group>"; };
 		FCA7278EABDA119394EFBF31 /* ArticleTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArticleTests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -96,6 +97,7 @@
 		6E3DE356E70B1ACED50B7C05 /* Widget */ = {
 			isa = PBXGroup;
 			children = (
+				CC2758F4B83817C09FE0D2F9 /* DailyTextWidget.entitlements */,
 				1F23735E8763F91489DB9C78 /* DailyTextWidget.swift */,
 				469D8E36EAED2E88D656F09D /* Info.plist */,
 			);
@@ -337,6 +339,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Widget/DailyTextWidget.entitlements;
 				COMBINE_HIDPI_IMAGES = YES;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
@@ -386,6 +389,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO;
 				CODE_SIGN_STYLE = Manual;
 				COPY_PHASE_STRIP = NO;
 				CURRENT_PROJECT_VERSION = 2;
@@ -555,6 +559,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Widget/DailyTextWidget.entitlements;
 				COMBINE_HIDPI_IMAGES = YES;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;

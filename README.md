@@ -8,14 +8,16 @@ Daily Reader runs on **macOS 14 or later** and uses the English voices installed
 
 *The light and dark mode screenshots use a sample reading and settings. The app retrieves the current reading when you open it.*
 
-## Get started
+## Install Daily Reader
 
-1. Open [`DailyReader.xcodeproj`](DailyReader.xcodeproj) in Xcode, select the **DailyReader** scheme and choose **My Mac**.
-2. Press **⌘R** to build and run. Connect to the internet for the first reading.
-3. Choose a **Reading voice**, adjust the speed from 0.75× to 1.40× and click **Preview voice**.
-4. Click **Read aloud now** to hear the date, scripture, reference and commentary.
+The DMG works on Apple silicon and Intel Macs running macOS 14 or later. You don’t need Xcode to install it.
 
-For a copy you can keep in Applications, follow [Build and install](#build-and-install).
+**Private test build.** The app is signed locally and hasn’t been notarized by Apple. macOS may block a downloaded copy on first launch. You can also [build from source](#build-from-source) on your own Mac.
+
+1. Open the **Daily Reader** disk image (`.dmg`) from [GitHub Releases](https://github.com/stephentwig/dailytext_auto_reader_macos/releases). Downloads require access to this private repository.
+2. Drag **Daily Reader** onto **Applications**. Wait for the copy to finish, then eject the disk image.
+3. Open **Daily Reader** from **Applications** while connected to the internet. This gives your schedule and Siri shortcut a permanent app location.
+4. Choose a **Reading voice**, adjust the speed from 0.75× to 1.40× and click **Preview voice**. Click **Read aloud now** to hear today’s reading.
 
 ## Listen and read along
 
@@ -67,15 +69,23 @@ Siri uses the [name of the shortcut](https://support.apple.com/guide/shortcuts-m
 
 Control-click the desktop, choose **Edit Widgets** and search for **Daily Reader** or **Daily Text**. Drag a small, medium or large widget onto the desktop and click **Done**. Click the widget to open the app or use the refresh arrow to request an update. macOS manages automatic widget updates.
 
-## Build and install
+## Build from source
 
-With Xcode installed and selected as the active developer directory, run the following from the repository root.
+Open [`DailyReader.xcodeproj`](DailyReader.xcodeproj) in Xcode, select the **DailyReader** scheme, choose **My Mac** and press **⌘R**. To build a release from the command line, select Xcode as the active developer directory and run the following from the repository root.
 
 ```sh
 ./Scripts/build.sh
 ```
 
-The [build script](Scripts/build.sh) runs the offline tests, builds the release app, checks its local signature and creates `build/Daily Reader.zip`. Unzip it, move **Daily Reader.app** into Applications and open it once. The app is signed for local use. Public distribution requires appropriate signing and notarization.
+The [build script](Scripts/build.sh) runs the offline tests, builds a universal release app, checks its local signature and creates `build/Daily Reader.zip`. Unzip it, move **Daily Reader.app** into Applications and open it once.
+
+To create a disk image and SHA-256 checksum as well, use Python 3.10 or later and run this command instead.
+
+```sh
+./Scripts/build.sh --dmg
+```
+
+The script installs the packaging tools in `build/dmg-tools` on first use. It mounts the image read-only, checks the Finder layout and Applications link, then verifies a temporary copy of the app and widget. The DMG and checksum appear in `build/`. This workflow uses local signing. For wider distribution, follow [Apple’s Developer ID signing and notarization guidance](https://developer.apple.com/documentation/security/notarizing-macos-software-before-distribution).
 
 The Xcode project is checked in. If you change targets or source file layout, update [`project.yml`](project.yml) and run `xcodegen generate` with XcodeGen installed.
 
