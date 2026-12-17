@@ -6,7 +6,7 @@ Read or listen to today’s English scripture and commentary from [Watchtower On
 
 Requires **macOS Sonoma 14 or later**. The same download works on Apple silicon and Intel Macs. No Xcode or extra voice model is required.
 
-> **Private test release.** Sign in with a GitHub account that has access to this repository. If you see a 404 error, check which account you’re using. This build is locally signed and hasn’t been notarized by Apple, so [macOS may block the first launch](#if-macos-blocks-daily-reader).
+> **Test release.** You can download the installer without a GitHub account. This build is locally signed and hasn’t been notarized by Apple, so [macOS may block the first launch](#if-macos-blocks-daily-reader).
 
 ## Install Daily Reader
 
