@@ -102,7 +102,15 @@ Siri uses the [name of the shortcut](https://support.apple.com/guide/shortcuts-m
 
 ## Add the desktop widget
 
-Control-click the desktop, choose **Edit Widgets** and search for **Daily Reader** or **Daily Text**. Drag a small, medium or large widget onto the desktop and click **Done**. Click the widget to open the app or use the refresh arrow to request an update. macOS manages automatic widget updates.
+The **Daily Text** widget shows today’s verse on your Mac desktop. Click the widget to open the full reading and commentary in Daily Reader.
+
+![The Daily Text widget on the left side of the Mac desktop shows the same verse as Daily Reader in dark mode on the right](docs/screenshots/desktop-widget.png)
+
+1. Control-click the desktop and choose **Edit Widgets**.
+2. Search for **Daily Reader** or **Daily Text**.
+3. Drag a small, medium or large widget onto the desktop and click **Done**.
+
+macOS manages automatic widget updates. Click the refresh arrow on the widget to request an update.
 
 ## Build from source
 
