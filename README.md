@@ -4,7 +4,9 @@
 
 **Daily Reader 1.1.0** · Mac installer (.dmg) · macOS 14 or later · Apple silicon and Intel
 
-The link downloads the installer directly. You don’t need a GitHub account, Xcode or a separate voice model.
+The link above downloads the Mac installer directly. You don’t need a GitHub account, Xcode or a separate voice model.
+
+**Using Windows?** [🪟 Download Daily Reader for Windows](https://github.com/stephentwig/dailytext_auto_reader_windows)
 
 Read or listen to today’s English scripture and commentary from [Watchtower Online Library](https://wol.jw.org/en/wol/h/r1/lp-e). Start a reading from the app, ask Siri, or schedule it to play each day, even after you quit Daily Reader.
 
