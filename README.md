@@ -1,6 +1,6 @@
 # Daily Reader for macOS
 
-## [📥 CLICK HERE to DOWNLOAD](https://github.com/stephentwig/dailytext_auto_reader_macos/releases/download/v1.1.0-beta.1/Daily-Reader-1.1.0.dmg)
+## [📥 CLICK HERE to DOWNLOAD - Mac OS](https://github.com/stephentwig/dailytext_auto_reader_macos/releases/download/v1.1.0-beta.1/Daily-Reader-1.1.0.dmg)
 
 **Daily Reader 1.1.0** · Mac installer (.dmg) · macOS 14 or later · Apple silicon and Intel
 
