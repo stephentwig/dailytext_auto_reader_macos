@@ -142,4 +142,4 @@ Preferences stay in macOS user defaults. The main app runs outside the App Sandb
 
 ## Credits
 
-The artwork and speech conventions come from the [Android project](https://github.com/thriftydorcas/dailytext-reader). Daily Reader is independently developed and is not affiliated with or endorsed by Jehovah’s Witnesses. The readings remain subject to their owners’ rights and the source site’s terms. Changes to the source page can affect retrieval.
+The artwork and speech conventions come from the [Android project](https://play.google.com/store/apps/details?id=com.keisha.dailyreader). Daily Reader is independently developed and is not affiliated with or endorsed by Jehovah’s Witnesses. The readings remain subject to their owners’ rights and the source site’s terms. Changes to the source page can affect retrieval.
