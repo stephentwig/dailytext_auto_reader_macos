@@ -1,16 +1,18 @@
 # Daily Reader for macOS
 
+## [📥 CLICK HERE to DOWNLOAD](https://github.com/stephentwig/dailytext_auto_reader_macos/releases/download/v1.1.0-beta.1/Daily-Reader-1.1.0.dmg)
+
+**Daily Reader 1.1.0** · Mac installer (.dmg) · macOS 14 or later · Apple silicon and Intel
+
+The link downloads the installer directly. You don’t need a GitHub account, Xcode or a separate voice model.
+
 Read or listen to today’s English scripture and commentary from [Watchtower Online Library](https://wol.jw.org/en/wol/h/r1/lp-e). Start a reading from the app, ask Siri, or schedule it to play each day, even after you quit Daily Reader.
 
-**[Download Daily Reader 1.1.0 for Mac (.dmg)](https://github.com/stephentwig/dailytext_auto_reader_macos/releases/download/v1.1.0-beta.1/Daily-Reader-1.1.0.dmg)** · [Release notes](https://github.com/stephentwig/dailytext_auto_reader_macos/releases/tag/v1.1.0-beta.1)
-
-Requires **macOS Sonoma 14 or later**. The same download works on Apple silicon and Intel Macs. No Xcode or extra voice model is required.
-
-> **Test release.** You can download the installer without a GitHub account. This build is locally signed and hasn’t been notarized by Apple, so [macOS may block the first launch](#if-macos-blocks-daily-reader).
+> **Test release.** This build is locally signed and hasn’t been notarized by Apple, so [macOS may block the first launch](#if-macos-blocks-daily-reader).
 
 ## Install Daily Reader
 
-1. **Download the installer.** Use the direct link above or choose **Daily-Reader-1.1.0.dmg** under **Assets** on the release page. You can skip the checksum and source code files.
+1. [**📥 CLICK HERE to DOWNLOAD**](https://github.com/stephentwig/dailytext_auto_reader_macos/releases/download/v1.1.0-beta.1/Daily-Reader-1.1.0.dmg) and wait for the installer to finish downloading.
 2. **Open the disk image.** In Finder, open **Downloads** and double-click **Daily-Reader-1.1.0.dmg**.
 3. **Copy the app.** Drag the **Daily Reader** icon on the left onto the **Applications** folder on the right and wait for the copy to finish.
 4. **Eject the disk image.** Click the eject symbol beside **Daily Reader** in the Finder sidebar.
@@ -41,7 +43,7 @@ shasum -a 256 ~/Downloads/Daily-Reader-1.1.0.dmg
 Compare the first 64 characters with the SHA-256 value for this release. If they differ, discard the file.
 
 ```text
-8cd56535e868f23741acdc099e88169e83aa632005b5123e52bb879f5c338a1e
+85dc117b03e4c40624ec7b61b1a2e4ce5746a6e94d3ff822cc656f75c02ee308
 ```
 
 </details>

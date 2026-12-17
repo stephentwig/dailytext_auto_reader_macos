@@ -17,6 +17,9 @@ settings:
   configs:
     Release:
       CODE_SIGN_INJECT_BASE_ENTITLEMENTS: NO
+      # Omit compiler debug maps that can include absolute paths on the build Mac.
+      GCC_GENERATE_DEBUGGING_SYMBOLS: NO
+      SWIFT_SERIALIZE_DEBUGGING_OPTIONS: NO
 targets:
   DailyReader:
     type: application

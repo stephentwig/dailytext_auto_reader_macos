@@ -17,6 +17,21 @@ BUILD = ROOT / "build"
 ICONS = {"Daily Reader.app": (155, 245), "Applications": (525, 245)}
 
 
+def verify_build_paths(directory):
+    """Reject build-machine paths in bundled files, including Apple UTF-16 metadata."""
+    paths = (Path.home(), ROOT, BUILD)
+    markers = {value.encode(encoding)
+               for path in paths if path != Path("/")
+               for value in (str(path), path.as_uri())
+               for encoding in ("utf-8", "utf-16-le", "utf-16-be")}
+    for file in directory.rglob("*"):
+        if file.is_symlink() or not file.is_file():
+            continue
+        data = file.read_bytes()
+        if any(marker in data for marker in markers):
+            raise RuntimeError(f"Local build path found in {file.relative_to(directory)}")
+
+
 def verify_bundle(bundle):
     check_call(["codesign", "--verify", "--deep", "--strict", bundle])
     contents = bundle / "Contents"
@@ -45,6 +60,7 @@ def verify_image(image, app, work):
     try:
         if os.readlink(mount / "Applications") != "/Applications":
             raise RuntimeError("Incorrect Applications shortcut")
+        verify_build_paths(mount)
         with DSStore.open(str(mount / ".DS_Store"), "r") as store:
             if store["."]["icvp"]["backgroundType"] != 2 or not (mount / ".background.tiff").is_file():
                 raise RuntimeError("Missing Finder background")
