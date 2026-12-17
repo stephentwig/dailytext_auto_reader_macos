@@ -2,24 +2,57 @@
 
 Read or listen to today’s English scripture and commentary from [Watchtower Online Library](https://wol.jw.org/en/wol/h/r1/lp-e). Start a reading from the app, ask Siri, or schedule it to play each day, even after you quit Daily Reader.
 
-Daily Reader runs on **macOS 14 or later** and uses the English voices installed on your Mac. Speech is generated on the device. No Kokoro model or separate speech service is required.
+**[Download Daily Reader 1.1.0 for Mac (.dmg)](https://github.com/stephentwig/dailytext_auto_reader_macos/releases/download/v1.1.0-beta.1/Daily-Reader-1.1.0.dmg)** · [Release notes](https://github.com/stephentwig/dailytext_auto_reader_macos/releases/tag/v1.1.0-beta.1)
+
+Requires **macOS Sonoma 14 or later**. The same download works on Apple silicon and Intel Macs. No Xcode or extra voice model is required.
+
+> **Private test release.** Sign in with a GitHub account that has access to this repository. If you see a 404 error, check which account you’re using. This build is locally signed and hasn’t been notarized by Apple, so [macOS may block the first launch](#if-macos-blocks-daily-reader).
+
+## Install Daily Reader
+
+1. **Download the installer.** Use the direct link above or choose **Daily-Reader-1.1.0.dmg** under **Assets** on the release page. You can skip the checksum and source code files.
+2. **Open the disk image.** In Finder, open **Downloads** and double-click **Daily-Reader-1.1.0.dmg**.
+3. **Copy the app.** Drag the **Daily Reader** icon on the left onto the **Applications** folder on the right and wait for the copy to finish.
+4. **Eject the disk image.** Click the eject symbol beside **Daily Reader** in the Finder sidebar.
+5. **Start listening.** Open **Finder → Applications → Daily Reader** while connected to the internet. Choose a **Reading voice** and click **Read aloud now**.
+
+<img src="docs/install.png" alt="Installation diagram showing the Daily Reader icon on the left and an arrow pointing to the Applications folder on the right" width="680">
+
+**Updating an existing copy?** First choose **Quit Daily Reader** from its menu bar icon. In step 3, drag the app into the folder that holds your existing copy and choose **Replace** when Finder asks. Reopen the installed copy and check your [daily schedule](#schedule-a-daily-reading).
+
+### If macOS blocks Daily Reader
+
+If macOS says it can’t verify the developer, cancel the alert and review [Apple’s safety guidance](https://support.apple.com/en-us/102445). Only proceed if you trust the source and have verified the download.
+
+1. After trying to open Daily Reader from **Applications**, go to **Apple menu → System Settings → Privacy & Security**.
+2. Scroll to **Security**. If **Open Anyway** appears beside **Daily Reader**, select it and follow the prompts. [Apple says this option is available for about an hour](https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unknown-developer-mh40616/mac).
+
+**Stop if macOS reports damage or malware.** Discard that copy and contact the maintainer. If your organization manages your Mac and blocks installation, contact your administrator.
+
+<details>
+<summary>How to verify the download (optional)</summary>
+
+If you saved the installer in Downloads, open Terminal and run the following command.
+
+```sh
+shasum -a 256 ~/Downloads/Daily-Reader-1.1.0.dmg
+```
+
+Compare the first 64 characters with the SHA-256 value for this release. If they differ, discard the file.
+
+```text
+8cd56535e868f23741acdc099e88169e83aa632005b5123e52bb879f5c338a1e
+```
+
+</details>
+
+## Listen and read along
+
+Daily Reader uses the English voices installed on your Mac. Speech is generated on the device without Kokoro or a separate speech service. Choose a speed from 0.75× to 1.40× and click **Preview voice** to try it.
 
 ![Daily Reader in light mode with a sample reading, the daily schedule and voice controls](docs/screenshots/reading.png)
 
 *The light and dark mode screenshots use a sample reading and settings. The app retrieves the current reading when you open it.*
-
-## Install Daily Reader
-
-The DMG works on Apple silicon and Intel Macs running macOS 14 or later. You don’t need Xcode to install it.
-
-**Private test build.** The app is signed locally and hasn’t been notarized by Apple. macOS may block a downloaded copy on first launch. You can also [build from source](#build-from-source) on your own Mac.
-
-1. Open the **Daily Reader** disk image (`.dmg`) from [GitHub Releases](https://github.com/stephentwig/dailytext_auto_reader_macos/releases). Downloads require access to this private repository.
-2. Drag **Daily Reader** onto **Applications**. Wait for the copy to finish, then eject the disk image.
-3. Open **Daily Reader** from **Applications** while connected to the internet. This gives your schedule and Siri shortcut a permanent app location.
-4. Choose a **Reading voice**, adjust the speed from 0.75× to 1.40× and click **Preview voice**. Click **Read aloud now** to hear today’s reading.
-
-## Listen and read along
 
 Daily Reader expands abbreviated Bible references and pauses before the commentary. Parenthetical scripture references and publication codes stay visible on the page but are skipped during playback.
 
